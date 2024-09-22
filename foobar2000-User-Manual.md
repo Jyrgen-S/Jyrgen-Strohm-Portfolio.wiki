@@ -8,11 +8,12 @@ Read time: ...
 3. [Installation Guide](#Installation-Guide)
 4. [Appearance](#Appearance)
 5. [Main Features](#Main-Features)
+- [Media Library](#Media-Library)
 
 
 ## Overview
 
-Foobar2000 is an advanced freeware audio player that makes it easy to manage and play audio files on your computer or mobile. Its supported audio formats are MP3, MP4, AAC, CD Audio, WMA, Vorbis, Opus, FLAC, WavPack, WAV, AIFF, Musepack, Speex, AU, SND.
+foobar2000 is an advanced freeware audio player that makes it easy to manage and play audio files on your computer or mobile. Its supported audio formats are MP3, MP4, AAC, CD Audio, WMA, Vorbis, Opus, FLAC, WavPack, WAV, AIFF, Musepack, Speex, AU, SND.
 
 ## Prerequisites
 
@@ -31,7 +32,7 @@ For older PCs, check foobar2000 v1.5 series.
 
 ## Installation guide
 
-You can install Foobar2000 by performing the following steps:
+You can install foobar2000 by performing the following steps:
 1. Download the latest version of foobar2000 from its official site. Save the installation file (.exe) and activate it by clicking on it. Click **Next >** to continue.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/1.png" alt="Screenshot of the first installation window" width="700px" />  
