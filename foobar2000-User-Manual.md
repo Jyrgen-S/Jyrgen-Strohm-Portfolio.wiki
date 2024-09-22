@@ -67,7 +67,7 @@ You can install foobar2000 by performing the following steps:
 
 When you run **foobar2000** for the very first time, the **Quick Appearance Setup** window will appear on your screen. It will provide you the opportunity to choose how you want your audio player to look. Pick a suitable layout and click **OK** to continue. Do not worry if you do not like any of the layouts; you can customise the player’s appearance to your liking later.
 
-<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/7.png" alt="Screenshot of the sixth installation window" width="700px" />
+<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/7.png" alt="User interface" width="700px" />
 
 The layout chosen for this manual consists of the following:
 1. **Menu bar:** a bar that contains drop-down menus which allow you to choose commands and perform tasks
