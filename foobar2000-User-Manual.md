@@ -32,7 +32,7 @@ For older PCs, check foobar2000 v1.5 series.
 ## Installation guide
 
 You can install Foobar2000 by performing the following steps:
-1. Download the latest version of Foobar2000 from its official site. Save the installation file (.exe) and activate it by clicking on it. Click **Next >** to continue.
+1. Download the latest version of foobar2000 from its official site. Save the installation file (.exe) and activate it by clicking on it. Click **Next >** to continue.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/1.png" alt="Screenshot of the first installation window" width="700px" />  
 
@@ -49,13 +49,16 @@ You can install Foobar2000 by performing the following steps:
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/4.png" alt="Screenshot of the fourth installation window" width="700px" />
 
-5. When given a choice to choose components, click **Install** to continue. What components are and how they function is explained in subchapter 3.1.
+5. When given a choice to choose components, click **Install** to continue. Components are plugins that enhance or extend the functionality of the core music player. These allow you to customise foobar2000 with additional features, tools, and appearance options. For more information, visit the official website.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/5.png" alt="Screenshot of the fifth installation window" width="700px" />
 
 6. Click **Finish** to close Setup.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/6.png" alt="Screenshot of the sixth installation window" width="700px" />
+
+
+
 
 ## Appearance
 
