@@ -71,10 +71,10 @@ When you run **foobar2000** for the very first time, the **Quick Appearance Setu
 
 The layout chosen for this manual consists of the following:
 1. **Menu bar:** a bar that contains drop-down menus which allow you to choose commands and perform tasks
-2. **Volume Control:** an area that enables you to adjust the sound level
-3. **Seekbar:** a slider that displays the progress of the audio file, showing how much has been played and how much is left
-4. **Album List pane:** a list of all folders and albums in your media library
-5. **Playback Controls bar:** playback control buttons
+2. **Playback Controls bar:** playback control buttons
+3. **Volume Control:** an area that enables you to adjust the sound level
+4. **Seekbar:** a slider that displays the progress of the audio file, showing how much has been played and how much is left
+5. **Album List pane:** a list of all folders and albums in your media library
 6. **Playlist pane:** an area where you can create and manage playlists
 7. **Spectrum pane:** a visual representation of the frequency spectrum of sound
 8. **A Minimized Spectrum**
