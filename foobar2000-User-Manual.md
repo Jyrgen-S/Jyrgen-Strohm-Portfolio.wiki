@@ -29,14 +29,18 @@ For older PCs, check foobar2000 v1.5 series.
 ## Installation guide
 
 You can install Foobar2000 by performing the following steps:
-1.	Download the latest version of Foobar2000 from its official site. Save the installation file (.exe) and activate it by clicking on it. Click **Next >** to continue.
+1. Download the latest version of Foobar2000 from its official site. Save the installation file (.exe) and activate it by clicking on it. Click **Next >** to continue.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/1.png" alt="Screenshot of the first installation window" width="700px" />  
 
 
-2.	Review the license agreement and click **I Agree** to continue the installation.
+2. Review the license agreement and click **I Agree** to continue the installation.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/2.png" alt="Screenshot of the first installation window" width="700px" />  
+
+3. Choose Standard installation as Install Type and click Next > to continue.
+
+<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/3.png" alt="Screenshot of the first installation window" width="700px" /> 
 
 ## Appearance
 
