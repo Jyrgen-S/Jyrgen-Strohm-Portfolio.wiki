@@ -67,9 +67,9 @@ When you run foobar2000 for the very first time, Quick Appearance Setup window w
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/7.png" alt="Screenshot of the sixth installation window" width="700px" />
 
 The layout chosen for this manual consists of the following:
-1)	Menu bar: a bar that contains drop-down menus which allow you to choose commands and perform tasks
-2)	Volume Control: an area that enables you to adjust the sound level
-3)	Seekbar: a slider that displays the progress of the audio file, showing how much has been played and how much is left
+1. **Menu bar:** a bar that contains drop-down menus which allow you to choose commands and perform tasks
+2. **Volume Control:** an area that enables you to adjust the sound level
+3. **Seekbar**: a slider that displays the progress of the audio file, showing how much has been played and how much is left
 4)	Album List pane: a list of all folders and albums in your media library
 5)	Playback Controls bar: playback control buttons
 6)	Playlist pane: an area where you can create and manage playlists
