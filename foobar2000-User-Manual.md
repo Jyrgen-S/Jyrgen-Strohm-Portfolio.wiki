@@ -100,6 +100,13 @@ You can browse your audio collection by performing the following steps:
 
 Playback is a feature that enables to play audio files in your media library. The following are the controls (buttons) that you can use to navigate through your audio files.
 
+| Feature       | Description                | Screenshot                  |
+|---------------|----------------------------|-----------------------------|
+| Feature 1     | This is the description.    | ![Image1](url_to_image1)     |
+| Feature 2     | Another description.        | ![Image2](url_to_image2)     |
+| Feature 3     | Yet another description.    | ![Image3](url_to_image3)     |
+
+
 
 ### Playlist
 
