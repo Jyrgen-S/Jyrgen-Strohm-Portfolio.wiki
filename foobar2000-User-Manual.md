@@ -26,6 +26,9 @@ For older PCs, check foobar2000 v1.5 series.
 
 
 
+
+
+
 ## Installation guide
 
 You can install Foobar2000 by performing the following steps:
@@ -36,11 +39,23 @@ You can install Foobar2000 by performing the following steps:
 
 2. Review the license agreement and click **I Agree** to continue the installation.
 
-<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/2.png" alt="Screenshot of the first installation window" width="700px" />  
+<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/2.png" alt="Screenshot of the second installation window" width="700px" />  
 
-3. Choose Standard installation as Install Type and click Next > to continue.
+3. Choose Standard installation as Install Type and click **Next >** to continue.
 
-<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/3.png" alt="Screenshot of the first installation window" width="700px" /> 
+<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/3.png" alt="Screenshot of the third installation window" width="700px" /> 
+
+4. Agree with the install location and click **Next >** to continue.
+
+<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/4.png" alt="Screenshot of the fourth installation window" width="700px" />
+
+5. When given a choice to choose components, click **Install** to continue. What components are and how they function is explained in subchapter 3.1.
+
+<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/5.png" alt="Screenshot of the fifth installation window" width="700px" />
+
+6. Click **Finish** to close Setup.
+
+<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/6.png" alt="Screenshot of the sixth installation window" width="700px" />
 
 ## Appearance
 
