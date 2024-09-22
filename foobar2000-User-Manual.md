@@ -102,7 +102,7 @@ Playback is a feature that enables to play audio files in your media library. Th
 
 | Button        | Screenshot                  |
 |---------------|-----------------------------|
-| ![Play](https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl1.png)     | This is the description.    |
+| ![Play]<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl1.png" alt="play" width="200px" />    | Start playback    |
 | Feature 2                    | Another description.        |
 | Feature 3                    | Yet another description.    | 
 
