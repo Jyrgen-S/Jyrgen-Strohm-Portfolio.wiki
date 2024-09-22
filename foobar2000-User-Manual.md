@@ -8,7 +8,7 @@ Read time: ...
 3. [Installation Guide](#Installation-Guide)
 4. [Appearance](#Appearance)
 5. [Main Features](#Main-Features)
-- [Media Library](#Media-Library)
+-- [Media Library](#Media-Library)
 
 
 ## Overview
