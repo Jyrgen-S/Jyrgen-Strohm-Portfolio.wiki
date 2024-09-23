@@ -78,7 +78,7 @@ The layout chosen for this manual consists of the following:
 6. **Album List pane:** a pane of all folders and albums in your media library 
 7. **Playlist pane:** a pane where you can view, create, and manage playlists
 8. **Spectrum pane:** a pane that provides a visual representation of the frequency spectrum of the audio being played
-9. **A Minimised Spectrum:** a minimized version of the spectrum pane that provides a smaller visual display of the audio frequency spectrum
+9. **Minimised Spectrum:** a minimized version of the spectrum pane that provides a smaller visual display of the audio frequency spectrum
 
 
 ## Main features
