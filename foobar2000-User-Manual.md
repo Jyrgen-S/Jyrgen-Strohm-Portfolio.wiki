@@ -138,8 +138,8 @@ Files in a playlist can be played sequentially, or in **random** or **shuffle** 
 
 To switch between playback modes:
 
--- For **random mode**, go to **Playback** > **Order** > **Random** from the menu bar.
--- For **shuffle mode**, go to **Playback** > **Order** > **Shuffle (tracks)**, **Shuffle (albums)**, or **Shuffle (folders)**, depending on your preference.
--- To repeat a playlist or a specific track, go to **Playback** > **Order** > **Repeat (playlist)** or **Repeat (track)**.
+* For **random mode**, go to **Playback** > **Order** > **Random** from the menu bar.
+* For **shuffle mode**, go to **Playback** > **Order** > **Shuffle (tracks)**, **Shuffle (albums)**, or **Shuffle (folders)**, depending on your preference.
+* To repeat a playlist or a specific track, go to **Playback** > **Order** > **Repeat (playlist)** or **Repeat (track)**.
 
 
