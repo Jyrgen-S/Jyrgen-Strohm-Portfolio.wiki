@@ -35,7 +35,7 @@ For older PCs, check foobar2000 v1.5 series.
 ## Installation guide
 
 You can install foobar2000 by performing the following steps:
-1. Download the latest version of foobar2000 from its official site. Save the installation file (.exe) and activate it by clicking on it. Click **Next >** to continue.
+1. Download the latest version of foobar2000 from the official site. Save the installation file (.exe) and run it by double-clicking on it. Click **Next >** to continue.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/1.png" alt="Screenshot of the first installation window" width="700px" />  
 
@@ -44,19 +44,19 @@ You can install foobar2000 by performing the following steps:
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/2.png" alt="Screenshot of the second installation window" width="700px" />  
 
-3. Choose Standard installation as Install Type and click **Next >** to continue.
+3. Select "Standard installation" as the installation type, then click **Next >** to proceed.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/3.png" alt="Screenshot of the third installation window" width="700px" /> 
 
-4. Agree with the install location and click **Next >** to continue.
+4. Confirm the install location and click **Next >** to continue.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/4.png" alt="Screenshot of the fourth installation window" width="700px" />
 
-5. When given a choice to choose components, click **Install** to continue. Components are plugins that enhance the functionality of foobar2000. These allow you to customise the music player with additional features, tools, and appearance options. The installation package includes the following add-ons - Equalizer DSP, Converter, File Operations, Archive Reader, Online Tagger. For more information, visit the official website.
+5. When prompted to select components, click **Install** to proceed. Components are plugins that enhance the functionality of foobar2000, allowing you to customize the player with additional features, tools, and appearance options. The installation package includes the following add-ons: Equalizer DSP, Converter, File Operations, Archive Reader, and Online Tagger. For more information, visit the official website.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/5.png" alt="Screenshot of the fifth installation window" width="700px" />
 
-6. Click **Finish** to close Setup.
+6. Click **Finish** to close the Setup.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/6.png" alt="Screenshot of the sixth installation window" width="700px" />
 
