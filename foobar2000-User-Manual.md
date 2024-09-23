@@ -56,7 +56,7 @@ You can install foobar2000 by performing the following steps:
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/5.png" alt="Screenshot of the fifth installation window" width="700px" />
 
-6. Click **Finish** to close the Setup.
+6. Click **Finish** to close the **Setup**.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/6.png" alt="Screenshot of the sixth installation window" width="700px" />
 
@@ -70,15 +70,15 @@ When you run foobar2000 for the very first time, the **Quick Appearance Setup** 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/7.png" alt="User interface" width="700px" />
 
 The layout chosen for this manual consists of the following:
-1. **Menu bar:** a bar that contains drop-down menus, allowing you to access commands and perform various tasks
-2. **Playback Controls bar:** a bar with playback control buttons, including play, pause, previous, and next
-3. **Volume Control:** a slider that allows you to adjust the sound level
-4. **Seekbar:** a slider that displays the progress of the current audio file, indicating how much has been played and how much remains
-5. **Playlist Tabs bar:** a bar that displays all the playlists you have created or opened, allowing you to easily switch between them
-6. **Album List pane:** a pane of all folders and albums in your media library 
-7. **Playlist pane:** a pane where you can view, create, and manage playlists
-8. **Spectrum pane:** a pane that provides a visual representation of the frequency spectrum of the audio being played
-9. **Minimised Spectrum:** a minimized version of the spectrum pane that provides a smaller visual display of the audio frequency spectrum
+1. **Menu bar:** a bar that contains drop-down menus, allowing you to access commands and perform various tasks.
+2. **Playback Controls bar:** a bar with playback control buttons, including play, pause, previous, and next.
+3. **Volume Control:** a slider that allows you to adjust the sound level.
+4. **Seekbar:** a slider that displays the progress of the current audio file, indicating how much has been played and how much remains.
+5. **Playlist Tabs bar:** a bar that displays all the playlists you have created or opened, allowing you to easily switch between them.
+6. **Album List pane:** a pane of all folders and albums in your media library. 
+7. **Playlist pane:** a pane where you can view, create, and manage playlists.
+8. **Spectrum pane:** a pane that provides a visual representation of the frequency spectrum of the audio being played.
+9. **Minimised Spectrum:** a minimized version of the spectrum pane that provides a smaller visual display of the audio frequency spectrum.
 
 
 ## Main features
@@ -100,7 +100,7 @@ The **Media Library** feature allows you to access and organise your digital aud
 
 You can browse your audio collection by performing the following steps:
 
-1. Under the **Album List** pane, click the **View** drop-down menu to select your desired view. Options include album, artist, genre, year, and more.
+1. Under the **Album List pane**, click the **View** drop-down menu to select your desired view. Options include album, artist, genre, year, and more.
 2. To narrow the displayed items in your selected view, type a keyword into the **Filter** search field. For example, to see all music organised by year, enter the desired year into the search field.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/albumlist.png" alt="Filter window" width="700px" />
@@ -127,7 +127,7 @@ A **playlist** is a list of audio files that can be played back. You can create,
 
 1. **Create a playlist** by opening an album or a folder in your file manager and selecting **File** > **Add files** or **Add folder** from the menu bar. You can also create a playlist by dragging an audio file, multiple files, or an entire album/folder into the **Playlist pane**.
 2. **Save a playlist** by selecting **File** > **Save playlist** from the menu bar, or by right-clicking the playlist in the **Playlist Tabs** bar and choosing **Save playlist**. Choose a location, name the playlist, and click **Save**. 
-3. **Load a playlist** by selecting **File** > **Load playlist** from the menu bar, or by right-clicking on the **Playlist Tabs** bar and selecting **Load playlist**. Find the playlist (.fpl file) and click **Open**.
+3. **Load a playlist** by selecting **File** > **Load playlist** from the menu bar, or by right-clicking on the **Playlist Tabs bar** and selecting **Load playlist**. Find the playlist (.fpl file) and click **Open**.
 
 
 Files in a playlist can be played sequentially, or in **random** or **shuffle** playback modes:
