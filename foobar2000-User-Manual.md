@@ -90,6 +90,8 @@ Media Library is a feature that enables you to access and organise your digital 
 2.	Click **Add** to add another or a new path as a source of your audio collection. Find a suitable folder and click **Select Folder** to continue.
 3.	Click **OK** to apply the changes.
 
+<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/musiclibrary.png" alt="Media Library window" width="700px" />
+
 You can browse your audio collection by performing the following steps:
 
 1.	Within the **Album List** pane, click on the drop-down menu **View** to choose the desired view for your audio collection. This includes album, artist, genre, year, and more.
