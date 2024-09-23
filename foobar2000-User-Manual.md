@@ -15,7 +15,7 @@ Read time: ...
 
 ## Overview
 
-foobar2000 is an advanced freeware audio player that makes it easy to manage and play audio files on your computer or mobile. Its supported audio formats are MP3, MP4, AAC, CD Audio, WMA, Vorbis, Opus, FLAC, WavPack, WAV, AIFF, Musepack, Speex, AU, SND.
+foobar2000 is an advanced freeware audio player that makes it easy to manage and play audio files on your computer or mobile device. It supports a wide range of audio formats, including MP3, MP4, AAC, CD Audio, WMA, Vorbis, Opus, FLAC, WavPack, WAV, AIFF, Musepack, Speex, AU, and SND.
 
 ## Prerequisites
 
@@ -44,7 +44,7 @@ You can install foobar2000 by performing the following steps:
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/2.png" alt="Screenshot of the second installation window" width="700px" />  
 
-3. Select "Standard installation" as the installation type, then click **Next >** to proceed.
+3. Select **Standard installation** as the installation type, then click **Next >** to proceed.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/3.png" alt="Screenshot of the third installation window" width="700px" /> 
 
@@ -52,7 +52,7 @@ You can install foobar2000 by performing the following steps:
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/4.png" alt="Screenshot of the fourth installation window" width="700px" />
 
-5. When prompted to select components, click **Install** to proceed. Components are plugins that enhance the functionality of foobar2000, allowing you to customize the player with additional features, tools, and appearance options. The installation package includes the following add-ons: Equalizer DSP, Converter, File Operations, Archive Reader, and Online Tagger. For more information, visit the official website.
+5. When prompted to select components, click **Install** to proceed. Components are plugins that enhance the functionality of foobar2000, allowing you to customise the player with additional features, tools, and appearance options. The installation package includes the following add-ons: Equalizer DSP, Converter, File Operations, Archive Reader, and Online Tagger. For more information, visit the official website.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/5.png" alt="Screenshot of the fifth installation window" width="700px" />
 
@@ -65,7 +65,7 @@ You can install foobar2000 by performing the following steps:
 
 ## Appearance
 
-When you run **foobar2000** for the very first time, the **Quick Appearance Setup** window will appear on your screen. It will provide you the opportunity to choose how you want your audio player to look. Pick a suitable layout and click **OK** to continue. Do not worry if you do not like any of the layouts; you can customise the player’s appearance to your liking later.
+When you run foobar2000 for the very first time, the **Quick Appearance Setup** window will appear on your screen. It will provide you the opportunity to choose how you want your audio player to look. Pick a suitable layout and click **OK** to continue. Do not worry if you do not like any of the layouts; you can customise the player’s appearance to your liking later.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/7.png" alt="User interface" width="700px" />
 
@@ -89,7 +89,7 @@ The **Media Library** feature allows you to access and organise your digital aud
 
 
 
-1. Click **File** on the menu bar, then select **Preferences > Media Library**.
+1. Click **File** on the menu bar, then select **Preferences** > **Media Library**.
 2. Under **Music folders**, you will see the current folder path used as the source of your audio collection. To remove it, select the path and click **Remove**.
 3. To add a new folder as a source, click **Add**, browse to the desired folder, and click **Select Folder**.
 4. Click **OK** to apply the changes.
@@ -110,7 +110,7 @@ You can browse your audio collection by performing the following steps:
 
 The **Playback** feature allows you to play audio files from your media library. Below are the control buttons you can use to navigate through your audio files:
 
-| Button        | Function                  |
+| **Button**        | **Function**                  |
 |---------------|-----------------------------|
 | <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl01.png" alt="image of a play button" width="40px" />    | Start playback    |
 | <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl02.png" alt="image of a pause button" width="40px" />                    | Pause playback        |
@@ -125,9 +125,9 @@ The **Playback** feature allows you to play audio files from your media library.
 
 A **playlist** is a list of audio files that can be played back. You can create, save, and load playlists by performing the following steps:
 
-1. **Create a playlist** by opening an album or a folder in your file manager and selecting **File > Add files** or **Add folder** from the menu bar. You can also create a playlist by dragging an audio file, multiple files, or an entire album/folder into the **Playlist pane**.
-2. **Save a playlist** by selecting **File > Save playlist** from the menu bar, or by right-clicking the playlist in the **Playlist Tabs** bar and choosing **Save playlist**. Choose a location, name the playlist, and click **Save**. 
-3. **Load a playlist** by selecting **File > Load playlist** from the menu bar, or by right-clicking on the **Playlist Tabs** bar and selecting **Load playlist**. Find the playlist (.fpl file) and click **Open**.
+1. **Create a playlist** by opening an album or a folder in your file manager and selecting **File** > **Add files** or **Add folder** from the menu bar. You can also create a playlist by dragging an audio file, multiple files, or an entire album/folder into the **Playlist pane**.
+2. **Save a playlist** by selecting **File** > **Save playlist** from the menu bar, or by right-clicking the playlist in the **Playlist Tabs** bar and choosing **Save playlist**. Choose a location, name the playlist, and click **Save**. 
+3. **Load a playlist** by selecting **File** > **Load playlist** from the menu bar, or by right-clicking on the **Playlist Tabs** bar and selecting **Load playlist**. Find the playlist (.fpl file) and click **Open**.
 
 
 Files in a playlist can be played sequentially, or in **random** or **shuffle** playback modes:
