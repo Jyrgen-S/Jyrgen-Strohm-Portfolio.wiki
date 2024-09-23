@@ -104,8 +104,8 @@ Playback is a feature that enables to play audio files in your media library. Th
 |---------------|-----------------------------|
 | <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl01.png" alt="image of a play button" width="40px" />    | Start playback    |
 | <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl02.png" alt="image of a pause button" width="40px" />                    | Pause playback        |
-|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl07.png" alt="image of a rewind button" width="40px" />                    | Go to a previous file    |
-|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl06.png" alt="image of a forward button" width="40px" />                    | Go to next file    |
+|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl07.png" alt="image of a rewind button" width="40px" />                    | Go to the previous file    |
+|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl06.png" alt="image of a forward button" width="40px" />                    | Go to the next file    |
 |  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl04.png" alt="image of a button that makes the music player start a random audio file from playback list" width="40px" />                    | Start a random audio file from playback list    |
 |  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl05.png" alt="image of a stop button" width="40px" />                    | Stop playback    | 
 
