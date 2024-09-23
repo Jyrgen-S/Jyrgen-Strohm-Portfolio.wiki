@@ -97,7 +97,7 @@ You can browse your audio collection by performing the following steps:
 1.	Within the **Album List** pane, click on the drop-down menu **View** to choose the desired view for your audio collection. This includes album, artist, genre, year, and more.
 2.	Narrow the items shown for the chosen view by entering a keyword into the **Filter** search field. For example, to see all of your music organised by year, enter the desired year into the search field.
 
-<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/albumlist.png" alt="Filter window" width="400px" />
+<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/albumlist.png" alt="Filter window" width="700px" />
 
 
 ### Playback
