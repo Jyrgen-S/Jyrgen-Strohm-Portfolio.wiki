@@ -52,19 +52,28 @@ You can install foobar2000 by performing the following steps:
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/3.png" alt="Screenshot of the third installation window" width="700px" /> 
 
+*Figure 3: Screenshot of the Install Type selection window*
+
+
 4. Confirm the install location and click **Next >** to continue.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/4.png" alt="Screenshot of the fourth installation window" width="700px" />
+
+*Figure 4: Screenshot of the Install Location window*
+
 
 5. When prompted to select components, click **Install** to proceed. Components are plugins that enhance the functionality of foobar2000, allowing you to customise the player with additional features, tools, and appearance options. The installation package includes the following add-ons: Equalizer DSP, Converter, File Operations, Archive Reader, and Online Tagger. For more information, visit the official website.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/5.png" alt="Screenshot of the fifth installation window" width="700px" />
 
+*Figure 5: Screenshot of the Components selection window*
+
+
 6. Click **Finish** to close the **Setup**.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/6.png" alt="Screenshot of the sixth installation window" width="700px" />
 
-
+*Figure 6: Screenshot of the installation completion screen*
 
 
 ## Appearance
@@ -72,6 +81,9 @@ You can install foobar2000 by performing the following steps:
 When you run foobar2000 for the very first time, the **Quick Appearance Setup** window will appear on your screen. It will provide you the opportunity to choose how you want your audio player to look. Pick a suitable layout and click **OK** to continue. Do not worry if you do not like any of the layouts; you can customise the player’s appearance to your liking later.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/7.png" alt="User interface" width="700px" />
+
+*Figure 7: Screenshot of the foobar2000 user interface with a selected layout*
+
 
 The layout chosen for this manual consists of the following:
 1. **Menu bar:** a bar that contains drop-down menus, allowing you to access commands and perform various tasks.
@@ -100,6 +112,9 @@ The **Media Library** feature allows you to access and organise your digital aud
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/musiclibrary.png" alt="Media Library window" width="700px" />
 
+*Figure 8: Screenshot of the foobar2000 Preferences window*
+
+
 ### Browsing Your Audio Collection
 
 You can browse your audio collection by performing the following steps:
@@ -108,6 +123,8 @@ You can browse your audio collection by performing the following steps:
 2. To narrow the displayed items in your selected view, type a keyword into the **Filter** search field. For example, to see all music organised by year, enter the desired year into the search field.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/albumlist.png" alt="Filter window" width="700px" />
+
+*Figure 9: Screenshot of the View drop-down menu and its Filter option under the Album List pane*
 
 
 ### Playback
@@ -122,6 +139,9 @@ The **Playback** feature allows you to play audio files from your media library.
 |  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl06.png" alt="image of a forward button" width="40px" />                    | Go to the next file    |
 |  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl04.png" alt="image of a button that makes the music player start a random audio file from playback list" width="40px" />                    | Play a random audio file from the playlist    |
 |  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl05.png" alt="image of a stop button" width="40px" />                    | Stop playback    | 
+
+*Table 1: Control buttons of the foobar2000 music player*
+
 
 
 
