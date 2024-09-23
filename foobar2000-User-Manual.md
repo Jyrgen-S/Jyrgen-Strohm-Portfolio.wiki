@@ -132,8 +132,8 @@ A **playlist** is a list of audio files that can be played back. You can create,
 
 Files in a playlist can be played sequentially, or in **random** or **shuffle** playback modes:
 
--- **Random mode** plays files in no particular order, with possible repetitions.
--- **Shuffle mode** plays files in random order but without repetitions until all files have been played.  
+* **Random mode** plays files in no particular order, with possible repetitions.
+* **Shuffle mode** plays files in random order but without repetitions until all files have been played.  
 
 
 To switch between playback modes:
