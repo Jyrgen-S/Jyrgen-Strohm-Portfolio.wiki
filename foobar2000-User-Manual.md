@@ -86,7 +86,7 @@ The layout chosen for this manual consists of the following:
 
 Media Library is a feature that enables you to access and organise your digital audio collection. By default, your audio files will be found in Music folder inside your computer user folder. You can change the location of your media library or add more folders as sources of your audio collection by performing the following steps:
 
-1.	Click (menu bar) **File > Preferences > Media Library**. Under Music folders click on the path that has been chosen as the current source of your audio collection. If you want to remove it, click **Remove**.
+1.	Click (menu bar) **File > Preferences > Media Library**. Under Music folders, click on the path that has been chosen as the current source of your audio collection. If you want to remove it, click **Remove**.
 2.	Click **Add** to add another or a new path as a source of your audio collection. Find a suitable folder and click **Select Folder** to continue.
 3.	Click **OK** to apply the changes.
 
