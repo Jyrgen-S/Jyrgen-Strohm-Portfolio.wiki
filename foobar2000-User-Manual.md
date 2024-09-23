@@ -123,12 +123,23 @@ The **Playback** feature allows you to play audio files from your media library.
 
 ### Playlist
 
-Playlist is a list of audio files that can be played back. You can create and load playlists by performing the following steps:
+A **playlist** is a list of audio files that can be played back. You can create, save, and load playlists by performing the following steps:
 
-1. Create a playlist by opening an album or a folder in your file manager and drag an audio file, files or an entire album/folder into the playlist pane.
-2. Save a playlist by clicking on the menu bar **File > Save Playlist** or right-clicking on the playlist in question on the Playlist bar and choosing **Save Playlist**. Find a suitable location, name your playlist and click **Save**. 
-3. Load a playlist by clicking on the menu bar **File > Load Playlist** or right-clicking on the on the Playlist bar and clicking **Load Playlist**. Find your playlist (.fpl file) and click **Open**.
+1. **Create a playlist** by opening an album or a folder in your file manager and selecting **File > Add files** or **Add folder** from the menu bar. You can also create a playlist by dragging an audio file, multiple files, or an entire album/folder into the **Playlist pane**.
+2. **Save a playlist** by selecting **File > Save playlist** from the menu bar, or by right-clicking the playlist in the **Playlist Tabs** bar and choosing **Save playlist**. Choose a location, name the playlist, and click **Save**. 
+3. **Load a playlist** by selecting **File > Load playlist** from the menu bar, or by right-clicking on the **Playlist Tabs** bar and selecting **Load playlist**. Find the playlist (.fpl file) and click **Open**.
 
-Files in a playlist can be played either sequentially or in random or shuffle playback order mode. Random mode plays files randomly, in no particular order, with possible repetitions. Shuffle mode plays files randomly, in no particular order, but without the possibility of repetitions, until all files in the playlist have been played. To play files in a playlist in random mode, click (menu bar) **Playback > Order > Random**. To play files in a playlist in shuffle mode, click (menu bar) **Playback > Order > (respectively) Shuffle (tracks)** or **Shuffle (albums) or Shuffle (folders)**. To play files in a playlist repeatedly, click (menu bar) **Playback > Order > Repeat (playlist)** or **Repeat (track)**.
+
+Files in a playlist can be played sequentially, or in **random** or **shuffle** playback modes:
+
+-- **Random mode** plays files in no particular order, with possible repetitions.
+-- **Shuffle mode** plays files in random order but without repetitions until all files have been played.  
+
+
+To switch between playback modes:
+
+-- For **random mode**, go to **Playback** > **Order** > **Random** from the menu bar.
+-- For **shuffle mode**, go to **Playback** > **Order** > **Shuffle (tracks)**, **Shuffle (albums)**, or **Shuffle (folders)**, depending on your preference.
+-- To repeat a playlist or a specific track, go to **Playback** > **Order** > **Repeat (playlist)** or **Repeat (track)**.
 
 
