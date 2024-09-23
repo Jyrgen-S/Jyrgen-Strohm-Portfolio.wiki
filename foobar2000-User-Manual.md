@@ -39,7 +39,7 @@ You can install foobar2000 by performing the following steps:
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/1.png" alt="Screenshot of the first installation window" width="700px" />  
 
-*Figure 1. Screenshot of the first installation window.*
+*Figure 1: Screenshot of the installation setup window.*
 
 
 2. Review the license agreement and click **I Agree** to continue the installation.
