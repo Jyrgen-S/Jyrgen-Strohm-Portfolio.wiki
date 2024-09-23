@@ -108,7 +108,7 @@ You can browse your audio collection by performing the following steps:
 
 ### Playback
 
-Playback is a feature that enables to play audio files in your media library. The following are the controls (buttons) that you can use to navigate through your audio files.
+The **Playback** feature allows you to play audio files from your media library. The following are the controls (buttons) that you can use to navigate through your audio files.
 
 | Button        | Function                  |
 |---------------|-----------------------------|
@@ -116,7 +116,7 @@ Playback is a feature that enables to play audio files in your media library. Th
 | <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl02.png" alt="image of a pause button" width="40px" />                    | Pause playback        |
 |  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl07.png" alt="image of a rewind button" width="40px" />                    | Go to the previous file    |
 |  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl06.png" alt="image of a forward button" width="40px" />                    | Go to the next file    |
-|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl04.png" alt="image of a button that makes the music player start a random audio file from playback list" width="40px" />                    | Start a random audio file from playback list    |
+|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl04.png" alt="image of a button that makes the music player start a random audio file from playback list" width="40px" />                    | Play a random audio file from the playlist    |
 |  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl05.png" alt="image of a stop button" width="40px" />                    | Stop playback    | 
 
 
