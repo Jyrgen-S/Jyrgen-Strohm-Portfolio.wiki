@@ -108,7 +108,7 @@ You can browse your audio collection by performing the following steps:
 
 ### Playback
 
-The **Playback** feature allows you to play audio files from your media library. The following are the controls (buttons) that you can use to navigate through your audio files.
+The **Playback** feature allows you to play audio files from your media library. Below are the control buttons you can use to navigate through your audio files:
 
 | Button        | Function                  |
 |---------------|-----------------------------|
