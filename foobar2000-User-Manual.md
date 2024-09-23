@@ -104,7 +104,8 @@ Playback is a feature that enables to play audio files in your media library. Th
 |---------------|-----------------------------|
 | <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl01.png" alt="play" width="40px" />    | Start playback    |
 | <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl02.png" alt="play" width="40px" />                    | Another description.        |
-|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl03.png" alt="play" width="40px" />                    | Yet another description.    |
+|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl07.png" alt="play" width="40px" />                    | Yet another description.    |
+|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl06.png" alt="play" width="40px" />                    | Yet another description.    |
 |  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl04.png" alt="play" width="40px" />                    | Yet another description.    |
 |  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl05.png" alt="play" width="40px" />                    | Yet another description.    | 
 
