@@ -1,1 +1,1 @@
-Welcome to the Jyrgen Strohm's Portfolio!
+Welcome to Jyrgen Strohm's Portfolio!
