@@ -1,1 +1,1 @@
-Welcome to the Jyrgen-Strohm-Portfolio wiki!
+Welcome to the Jyrgen Strohm's Portfolio!
