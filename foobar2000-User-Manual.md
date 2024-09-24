@@ -147,7 +147,7 @@ The **Playback** feature allows you to play audio files from your media library.
 
 ### Playlist
 
-A **playlist** is a list of audio files that can be played back. You can create, save, and load playlists by performing the following steps:
+The **Playlist** feature allows you to create, save, and load playlists by performing the following steps:
 
 1. **Create a playlist** by opening an album or a folder in your file manager and selecting **File** > **Add files** or **Add folder** from the menu bar. You can also create a playlist by dragging an audio file, multiple files, or an entire album/folder into the **Playlist pane**.
 2. **Save a playlist** by selecting **File** > **Save playlist** from the menu bar, or by right-clicking the playlist in the **Playlist Tabs** bar and choosing **Save playlist**. Choose a location, name the playlist, and click **Save**. 
