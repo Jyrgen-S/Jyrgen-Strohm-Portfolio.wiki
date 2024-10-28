@@ -1,4 +1,4 @@
-> **Disclaimer**: This documentation has been created as part of Jürgen Strohm's portfolio and is not officially endorsed by, nor is Jürgen Strohm affiliated with, foobar2000. The content of this documentation is copyrighted and intended for illustrative purposes only. It applies to foobar2000 version 2.1.6. The information provided may be inaccurate or outdated as of October 1, 2024.
+> **Disclaimer**: This documentation has been created as part of Jürgen Strohm's portfolio and is not officially endorsed by, nor is Jürgen Strohm affiliated with, foobar2000. The content of this documentation is copyrighted and intended for illustrative purposes only. It applies to foobar2000 version 2.1.6. The information provided may be inaccurate or outdated as of October 25, 2024.
 
 Reading time: 6-8 minutes
 
