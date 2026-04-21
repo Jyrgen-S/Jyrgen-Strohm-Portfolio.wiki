@@ -31,12 +31,13 @@ A standard PC with an Intel or AMD processor. Most modern computers will meet th
 For older systems, earlier versions of foobar2000 are available.
 
 **Installation Type selection**
+
 foobar2000 is available on multiple platforms, including Windows, macOS, Android, and iOS. This document focuses on the Windows version of the application, which offers the most extensive functionality and customisation options.
 
 For Windows, foobar2000 is available in both 32-bit and 64-bit versions.
-•	64-bit: recommended for most users. Choose this version if you are unsure. It is designed for modern systems and offers better performance. 
-•	32-bit: use this version only if you rely on older third-party plugins that do not work with the 64-bit version.
-•	ARM: use this version only if your device uses an ARM-based processor. Most standard Windows PCs do not require this version.
+* **64-bit:** recommended for most users. Choose this version if you are unsure. It is designed for modern systems and offers better performance. 
+* **32-bit:** use this version only if you rely on older third-party plugins that do not work with the 64-bit version.
+* **ARM:** use this version only if your device uses an ARM-based processor. Most standard Windows PCs do not require this version.
 
 
 
@@ -47,41 +48,41 @@ You can install foobar2000 by performing the following steps:
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/1.png" alt="Screenshot of the installation setup window" width="700px" />  
 
-*Figure 1: Screenshot of the installation setup window*
+*Figure 1: foobar2000 installation setup window*
 
 
 2. Review the license agreement and click **I Agree** to continue the installation.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/2.png" alt="Screenshot of the foobar2000 License Agreement window" width="700px" />  
 
-*Figure 2: Screenshot of the foobar2000 License Agreement window*
+*Figure 2: foobar2000 License Agreement window*
 
 3. Select **Standard installation** as the installation type, then click **Next >** to proceed.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/3.png" alt="Screenshot of the Install Type selection window" width="700px" /> 
 
-*Figure 3: Screenshot of the Install Type selection window*
+*Figure 3: foobar2000 Install Type selection window*
 
 
 4. Confirm the install location and click **Next >** to continue.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/4.png" alt="Screenshot of the Install Location window" width="700px" />
 
-*Figure 4: Screenshot of the Install Location window*
+*Figure 4: foobar2000 Install Location window*
 
 
-5. When prompted to select components, click **Install** to proceed. Components are plugins that enhance the functionality of foobar2000, allowing you to customise the player with additional features, tools, and appearance options. The installation package includes the following add-ons: Equalizer DSP, Converter, File Operations, Archive Reader, and Online Tagger. For more information, visit the official website.
+5. When prompted to select components, click **Install** to proceed. Components are plugins that enhance the functionality of foobar2000, allowing you to customise the player with additional features, tools, and appearance options. The installation package includes the following add-ons: Equalizer DSP, Converter, File Operations, Archive Reader, Online Tagger, and UPnP Tools. For more information, visit the official website.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/5.png" alt="Screenshot of the Components selection window" width="700px" />
 
-*Figure 5: Screenshot of the Components selection window*
+*Figure 5: foobar2000 Components selection window*
 
 
 6. Click **Finish** to close the **Setup**.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/6.png" alt="Screenshot of the installation completion screen" width="700px" />
 
-*Figure 6: Screenshot of the installation completion screen*
+*Figure 6: foobar2000 installation completion window*
 
 
 ## Appearance
@@ -90,10 +91,10 @@ When you run foobar2000 for the very first time, the **Quick Appearance Setup** 
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/7.png" alt="Screenshot of the foobar2000 user interface with a selected layout" width="1000px" />
 
-*Figure 7: Screenshot of the foobar2000 user interface with a selected layout*
+*Figure 7: foobar2000 user interface with a selected layout*
 
 
-The layout chosen for this manual consists of the following:
+The layout chosen for this guide consists of the following:
 1. **Menu bar:** a bar that contains drop-down menus, allowing you to access commands and perform various tasks.
 2. **Playback Controls bar:** a bar with playback control buttons, including play, pause, previous, and next.
 3. **Volume Control:** a slider that allows you to adjust the sound level.
@@ -115,12 +116,12 @@ The **Media Library** feature allows you to access and organise your digital aud
 
 1. Click **File** on the menu bar, then select **Preferences** > **Media Library**.
 2. Under **Music folders**, you will see the current folder path used as the source of your audio collection. To remove it, select the path and click **Remove**.
-3. To add a new folder as a source, click **Add**, browse to the desired folder, and click **Select Folder**.
+3. To add a new folder as a source, click **+Folder**, browse to the desired folder, and click **Select Folder**. You can add multiple folders if your audio files are stored in different locations.
 4. Click **OK** to apply the changes.
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/musiclibrary.png" alt="Screenshot of the foobar2000 Preferences window" width="700px" />
 
-*Figure 8: Screenshot of the foobar2000 Preferences window*
+*Figure 8: foobar2000 Preferences window*
 
 
 ### Browsing Your Audio Collection
@@ -132,7 +133,7 @@ You can browse your audio collection by performing the following steps:
 
 <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/albumlist.png" alt="Screenshot of the View drop-down menu and its Filter option under the Album List pane" width="700px" />
 
-*Figure 9: Screenshot of the View drop-down menu and its Filter option under the Album List pane*
+*Figure 9: foobar2000 View drop-down menu and its Filter option under the Album List pane*
 
 
 ### Playback
@@ -143,12 +144,12 @@ The **Playback** feature allows you to play audio files from your media library.
 |---------------|-----------------------------|
 | <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl01.png" alt="image of a play button" width="40px" />    | Start playback    |
 | <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl02.png" alt="image of a pause button" width="40px" />                    | Pause playback        |
-|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl07.png" alt="image of a rewind button" width="40px" />                    | Go to the previous file    |
-|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl06.png" alt="image of a forward button" width="40px" />                    | Go to the next file    |
-|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl04.png" alt="image of a button that makes the music player start a random audio file from playback list" width="40px" />                    | Play a random audio file from the playlist    |
+|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl07.png" alt="image of a rewind button" width="40px" />                    | Play the previous track    |
+|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl06.png" alt="image of a forward button" width="40px" />                    | Play the next track    |
+|  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl04.png" alt="image of a button that makes the music player start a random audio file from playback list" width="40px" />                    | Play a random track    |
 |  <img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/pl05.png" alt="image of a stop button" width="40px" />                    | Stop playback    | 
 
-*Table 1: Control buttons of the foobar2000 music player*
+*Table 1: foobar2000 control buttons*
 
 
 
