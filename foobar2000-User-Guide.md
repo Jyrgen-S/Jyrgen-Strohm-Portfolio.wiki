@@ -1,10 +1,10 @@
-> **Disclaimer**: This documentation has been created as part of Jürgen Strohm's portfolio and is not officially endorsed by, nor is Jürgen Strohm affiliated with, foobar2000. The content of this documentation is copyrighted and intended for illustrative purposes only. It applies to foobar2000 version 2.1.6. The information provided may be inaccurate or outdated as of October 25, 2024.
+> **Disclaimer**: This documentation has been created as part of Jürgen Strohm's portfolio and is not officially endorsed by, nor is Jürgen Strohm affiliated with, foobar2000. The content of this documentation is copyrighted and intended for illustrative purposes only. It applies to foobar2000 version 2.25.8. The information provided may be inaccurate or outdated as of April 21, 2026.
 
 Reading time: 6-8 minutes
 
 # Table of Contents
-1. [Overview](#Overview)
-2. [Prerequisites](#Prerequisites)
+1. [About this guide](#About-This-Guide)
+2. [Prerequisites and Installation Type selection](#Prerequisites-And-Installation-Type-Selection)
 3. [Installation Guide](#Installation-Guide)
 4. [Appearance](#Appearance)
 5. [Main Features](#Main-Features)
@@ -13,22 +13,30 @@ Reading time: 6-8 minutes
      - [Playlist](#Playlist)
 
 
-## Overview
+## About this guide
 
-foobar2000 is an advanced freeware audio player that makes it easy to manage and play audio files on your computer or mobile device. It supports a wide range of audio formats, including MP3, MP4, AAC, CD Audio, WMA, Vorbis, Opus, FLAC, WavPack, WAV, AIFF, Musepack, Speex, AU, and SND.
+foobar2000 is a lightweight and advanced audio player designed for efficient playback and flexible media management. It supports a wide range of audio formats, including MP3, AAC, CD Audio, WMA, FLAC, WavPack, WAV, AIFF, Musepack, Speex, AU/SND, and DTS.
+ 
+This user guide provides a structured approach to using the software. It is intended for both new and intermediate users. The content is organised into clear, sequential sections covering installation, interface navigation, and playback. Users may follow the guide step by step or refer directly to specific sections as needed.
 
-## Prerequisites
+
+## Prerequisites and Installation Type selection
 
 **Operating System**  
 Windows 7 or newer.
 
 **Hardware**  
-A x86 (AMD, Intel or compatible) processor with SSE2 instruction set. Any PC made within the last 15 years.  
-  
-For older PCs, check foobar2000 v1.5 series.
+A standard PC with an Intel or AMD processor. Most modern computers will meet these requirements. 
 
+For older systems, earlier versions of foobar2000 are available.
 
+**Installation Type selection**
+foobar2000 is available on multiple platforms, including Windows, macOS, Android, and iOS. This document focuses on the Windows version of the application, which offers the most extensive functionality and customisation options.
 
+For Windows, foobar2000 is available in both 32-bit and 64-bit versions.
+•	64-bit: recommended for most users. Choose this version if you are unsure. It is designed for modern systems and offers better performance. 
+•	32-bit: use this version only if you rely on older third-party plugins that do not work with the 64-bit version.
+•	ARM: use this version only if your device uses an ARM-based processor. Most standard Windows PCs do not require this version.
 
 
 
