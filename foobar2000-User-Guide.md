@@ -119,7 +119,7 @@ The **Media Library** feature allows you to access and organise your digital aud
 3. To add a new folder as a source, click **+Folder**, browse to the desired folder, and click **Select Folder**. You can add multiple folders if your audio files are stored in different locations.
 4. Click **OK** to apply the changes.
 
-<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/musiclibrary.png" alt="Screenshot of the foobar2000 Preferences window" width="700px" />
+<img src="https://raw.githubusercontent.com/Jyrgen-S/Jyrgen-Strohm-Portfolio/refs/heads/main/medialibrary.png" alt="Screenshot of the foobar2000 Preferences window" width="700px" />
 
 *Figure 8: foobar2000 Preferences window*
 
