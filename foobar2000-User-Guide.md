@@ -25,13 +25,12 @@ This user guide provides a structured approach to using the software. It is inte
 ### Operating System 
 Windows 7 or newer.
 
-**Hardware**  
+### Hardware  
 A standard PC with an Intel or AMD processor. Most modern computers will meet these requirements. 
 
 For older systems, earlier versions of foobar2000 are available.
 
-**Installation Type selection**
-
+### Installation Type selection
 foobar2000 is available on multiple platforms, including Windows, macOS, Android, and iOS. This document focuses on the Windows version of the application, which offers the most extensive functionality and customisation options.
 
 For Windows, foobar2000 is available in both 32-bit and 64-bit versions.
