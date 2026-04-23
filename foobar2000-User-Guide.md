@@ -22,7 +22,7 @@ This user guide provides a structured approach to using the software. It is inte
 
 ## Prerequisites and Installation Type selection
 
-**Operating System**  
+### Operating System 
 Windows 7 or newer.
 
 **Hardware**  
